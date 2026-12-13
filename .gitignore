@@ -238,3 +238,11 @@ __marimo__/
 
 # Generated training and preloaded tensor caches
 /cache/preloaded_windows/*.pt
+# Generated training caches and model checkpoints
+/cache/
+/models/*.pt
+/models/*.pt.tmp
+/models/action_fusion_final_v1.pt
+/models/fusion_test_predictions_v1.csv
+*.pt.tmp
+*.final.tmp

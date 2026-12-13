@@ -1,0 +1,33 @@
+{
+  "release": "1k",
+  "architecture": "CounterStrikeCNN",
+  "window_size": 16,
+  "input_frames": 15,
+  "window_stride": 4,
+  "match_limit_per_split": 6,
+  "image_size": 112,
+  "button_names": [
+    "forward",
+    "back",
+    "left",
+    "right",
+    "jump",
+    "duck",
+    "walk",
+    "fire",
+    "rightclick",
+    "reload",
+    "inspect",
+    "use"
+  ],
+  "num_weapons": 256,
+  "learning_rate": 0.001,
+  "epochs": 5,
+  "seed": 42,
+  "metrics": {
+    "exact_button_match_accuracy": 0.15,
+    "mean_button_accuracy": 0.8854166666666666,
+    "mean_mouse_absolute_error": 0.25948117971420287,
+    "weapon_accuracy": 1.0
+  }
+}
